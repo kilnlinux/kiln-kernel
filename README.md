@@ -52,7 +52,7 @@ repository and updates with the rest of the system (`sudo pacman -Syu`, or
 Kiln Hub's Updates page). To add it as a kernel, use Kiln Hub's Kernels page, or:
 
 ```sh
-distroctl kernel install linux-kiln
+kilnctl kernel install linux-kiln
 ```
 
 ## Maintaining it
